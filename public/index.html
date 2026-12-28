@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SENTINEL — fictional autonomous infrastructure simulation">
+  <title>SENTINEL | Autonomous AI Command System</title>
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/globe.js" defer></script>
+  <script src="/js/dashboard.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#overview" aria-label="SENTINEL dashboard"><svg viewBox="0 0 42 40" aria-hidden="true"><path d="M3 5H39L21 36Z M11 10H31L21 27Z" fill="none" stroke="currentColor" stroke-width="2.5"/></svg><span>SENTINEL<small>AUTONOMOUS AI COMMAND SYSTEM</small></span></a>
+    <div class="header-right"><span class="tag">SIMULATION / LOCAL ENVIRONMENT</span><span id="clock" class="mono"></span><span class="operator">OPERATOR-01</span></div>
+  </header>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <span class="eyebrow">COMMAND / 01</span>
+      <nav aria-label="Application views"><a href="#overview" class="selected" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Command center</span></a><a href="#agents"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 21v-3a7 7 0 0 1 14 0v3M3 9a3 3 0 0 1 3-3M21 9a3 3 0 0 0-3-3"/></svg><span>Agents</span></a><a href="#missions"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12 21 3"/></svg><span>Missions</span></a><a href="#simulation"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l12-7Z"/></svg><span>Simulation</span></a><a href="#threats"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 21h20Z M12 9v5 M12 17v1"/></svg><span>Threats</span></a><a href="#resources"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M8 1v3m8-3v3M8 20v3m8-3v3M1 8h3m-3 8h3m16-8h3m-3 8h3"/></svg><span>Resources</span></a><a href="#analytics"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 16l4-5 4 2 6-7"/></svg><span>Telemetry</span></a><a href="#logs"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h6"/></svg><span>Event logs</span></a><a href="/api/world" target="_blank" rel="noopener"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg><span>REST API ↗</span></a></nav>
+      <div class="side-bottom"><span class="core-dot"></span><strong>Simulation environment</strong><p>Local rule-based core<br>Fictional scenarios only</p></div>
+    </aside>
+    <main id="overview" data-view="overview">
+      <section class="intro"><div><div class="eyebrow">SENTINEL / OPERATIONS CENTER</div><h1 id="page-title">Command overview</h1><p id="page-description">Monitor sectors, deploy simulated agents and resolve fictional incidents.</p></div><div class="controls"><button id="tick" type="button"><span aria-hidden="true">»</span> Advance cycle</button><button id="auto" type="button" class="primary" aria-pressed="false">Start auto mode</button></div></section>
+      <div id="notice" class="notice" role="status" aria-live="polite">Connecting to SENTINEL core…</div>
+      <section class="summary" aria-label="System overview">
+        <div class="metric stability-metric"><span>System stability</span><strong id="stability">—</strong><small>100 − active risk</small><span class="metric-ring" id="stability-ring" aria-hidden="true"></span></div>
+        <div class="metric risk"><span>Risk level</span><strong id="risk">—</strong><small>Combined active threat risk</small><span class="metric-ring" id="risk-ring" aria-hidden="true"></span></div>
+        <div class="metric"><span>Active agents</span><strong id="active-agents">—</strong><small>Autonomous response units</small></div>
+        <div class="metric"><span>Active threats</span><strong id="active-threats">—</strong><small>Uncontained incidents</small></div>
+        <div class="metric"><span>Open missions</span><strong id="open-missions">—</strong><small>Active and queued</small></div>
+      </section>
+      <div class="layout">
+        <section class="panel map-panel" aria-labelledby="map-title"><div class="panel-head"><div><span class="eyebrow">01 / THEATER OF OPERATIONS</span><h2 id="map-title">Global mission map</h2></div><div class="map-actions"><button id="rotate-west" type="button" title="Rotate globe west" aria-label="Rotate globe west">‹</button><button id="rotate-east" type="button" title="Rotate globe east" aria-label="Rotate globe east">›</button><button id="globe-reset" type="button">Reset view</button></div></div>
+          <div class="map-content"><div class="globe"><canvas id="globe-canvas" aria-label="Interactive schematic Earth. Drag to rotate; use sector buttons to select an incident target."></canvas><div class="map-hint">Drag to rotate · Select a sector</div></div><div class="sector-wrap"><span class="field-heading">Sector status</span><div id="sectors" class="sector-list"></div></div></div>
+        </section>
+        <section class="panel" id="agents"><div class="panel-head"><div><span class="eyebrow">02 / RESPONSE UNITS</span><h2>Autonomous agents</h2></div><div class="agent-head-controls"><span id="agent-count" class="tag">—</span><button type="button" id="new-agent">+ New agent</button></div></div><div id="agent-list" class="agent-list"></div><section id="agent-dialog" class="agent-editor" hidden>  
+    <div class="panel-head"><div><span class="eyebrow">AGENT CONFIGURATION</span><h2 id="agent-dialog-title">New agent</h2></div><button type="button" id="close-agent" aria-label="Close configuration">Close</button></div>
+    <form id="agent-form">
+      <label for="agent-name">Codename</label><input id="agent-name" required minlength="2" maxlength="24" placeholder="E.g. VEGA" autocomplete="off">
+      <label for="agent-role">Specialization</label><select id="agent-role"><option>Reconnaissance</option><option>Threat Response</option><option>Resource Management</option><option>Predictive Analysis</option></select>
+      <p class="muted" id="agent-help">New agents start at full energy and integrity.</p>
+      <p id="agent-error" role="alert"></p><div id="delete-confirm" hidden><p>Remove this agent? Completed mission history will be retained.</p><button id="confirm-delete" type="button" class="danger-button">Confirm removal</button><button id="cancel-delete" type="button">Cancel</button></div>
+      <button type="submit" class="primary" id="save-agent">Register agent</button>
+      <div class="agent-dialog-actions"><button type="button" id="toggle-agent" hidden>Disable agent</button><button type="button" id="delete-agent" class="danger-button" hidden>Delete agent</button></div>
+    </form>
+  </section></section>
+        <section class="panel" id="simulation"><div class="panel-head"><div><span class="eyebrow">03 / SCENARIO CONTROL</span><h2>Incident simulator</h2></div><span class="tag">FICTIONAL</span></div><form id="incident-form"><label for="sector">Target sector</label><select id="sector" required></select><label for="scenario">Incident type</label><select id="scenario" required><option value="OUTAGE">Infrastructure outage · Critical</option><option value="OVERLOAD">Resource overload · High</option><option value="ANOMALY">Network anomaly · Medium</option><option value="DATA_INTEGRITY">Data integrity fault · High</option></select><button class="primary danger-button" type="submit" id="inject">Inject simulated incident</button></form><p class="muted">Auto mode advances every 5 seconds while this page is open.</p></section>
+        <section class="panel" id="missions"><div class="panel-head"><div><span class="eyebrow">04 / ACTIVE OPERATIONS</span><h2>Mission queue</h2></div><div class="controls"><span id="mission-count" class="tag">—</span><select id="mission-filter" aria-label="Filter missions"><option value="OPEN">Open missions</option><option value="COMPLETED">Completed</option><option value="ALL">All missions</option></select></div></div><div id="mission-list" class="mission-list"></div></section>
+        <section class="panel" id="threats"><div class="panel-head"><div><span class="eyebrow">05 / INCIDENT REGISTER</span><h2>Threat intelligence</h2></div><select id="threat-filter" aria-label="Filter threats"><option value="ACTIVE">Active</option><option value="ALL">All threats</option><option value="CONTAINED">Contained</option></select></div><div class="table-scroll"><table><thead><tr><th>Incident</th><th>Sector</th><th>Severity</th><th>Status</th></tr></thead><tbody id="threat-list"></tbody></table></div></section>
+        <section class="panel" id="resources"><div class="panel-head"><div><span class="eyebrow">06 / CORE CAPACITY</span><h2>Resource allocation</h2></div><span class="tag">SIMULATED</span></div><div id="resource-list" class="resources"></div><form id="allocation-form" class="allocation-form"><label for="compute-limit">Compute allocation: <output id="compute-value">100%</output></label><input id="compute-limit" type="range" min="25" max="100" step="5" value="100"><button id="apply-allocation" type="submit">Apply allocation</button><p class="muted">Lower allocation slows mission progress. Current allocation: <strong id="compute-current">—</strong>.</p></form></section>
+        <section class="panel" id="analytics"><div class="panel-head"><div><span class="eyebrow">07 / TELEMETRY</span><h2>System trends</h2></div><span class="tag">PERSISTENT</span></div><div class="chart-legend"><span>● Stability</span><span>● Risk</span></div><svg id="chart" viewBox="0 0 440 150" role="img" aria-label="Stability and risk from observed simulation updates"></svg><p class="muted">Last 60 simulation updates · Stored in MongoDB.</p></section>
+        <section class="panel" id="logs"><div class="panel-head"><div><span class="eyebrow">08 / AUDIT TRAIL</span><h2>Live event log</h2></div><select id="log-filter" aria-label="Filter logs"><option value="ALL">All levels</option><option>INFO</option><option>WARN</option><option>SUCCESS</option></select></div><div id="log-list" class="log-list" aria-label="Simulation events"></div></section>
+      </div>
+    </main>
+  </div>
+  <footer><span class="mono">SENTINEL / v1.1</span><span id="api-status">REST API: checking</span><span id="db-status">MongoDB: checking</span><span id="last-sync">Last sync: —</span><span>LOCAL SIMULATION</span></footer>
+
+</body>
+</html>

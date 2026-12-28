@@ -1,0 +1,1 @@
+Land sample coordinates derived from Natural Earth 1:110m low-resolution geographic data, public domain (naturalearthdata.com). Sector locations are schematic and do not represent real operational infrastructure.
